@@ -1,6 +1,6 @@
 ### Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-I'm Joao, a **Kinesiology graduate (BSc, University of Calgary, Nov 2026)** interested in the intersection of human physiology, data analysis and computational health science. I'm a builder and tinkerer at heart.
+I'm Joao, a **Kinesiology graduate (BSc, University of Calgary, Aug 2026)** interested in the intersection of human physiology, data analysis and computational health science. I'm a builder and tinkerer at heart.
 
 [![Website](https://img.shields.io/badge/Website-joaopelinca.github.io-blue?style=flat&logo=githubpages&logoColor=white)](https://joaopelinca.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joaopelinca-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopelinca/)
