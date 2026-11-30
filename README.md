@@ -1,6 +1,6 @@
 ### Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-I'm Joao, a **Kinesiology graduate (BSc, University of Calgary, 2026)** working at the intersection of human physiology, data analysis and computational health science. Medicine is my long-term goal, and I'm a builder and tinkerer at heart.
+I'm Joao, a **Kinesiology graduate (BSc, University of Calgary, 2026)** interested in the intersection of human physiology, data analysis and computational health science. I'm a builder and tinkerer at heart.
 
 [![Website](https://img.shields.io/badge/Website-joaopelinca.github.io-blue?style=flat&logo=githubpages&logoColor=white)](https://joaopelinca.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joaopelinca-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopelinca/)
@@ -45,4 +45,4 @@ I'm Joao, a **Kinesiology graduate (BSc, University of Calgary, 2026)** working 
 
 - I'm originally from Recife, Brazil, and moved to Canada in 2018 when I was 14.
 - I'm fluent in English and Portuguese.
-- Outside of work you'll find me playing tennis, soccer or piano, snowboarding, reading, or gaming.
+- In my free time I enjoy tennis, soccer and snowboarding, playing piano, reading and video games.
